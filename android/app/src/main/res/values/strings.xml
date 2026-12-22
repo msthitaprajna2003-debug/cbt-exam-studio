@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CBT Exam Studio</string>
+    <string name="title_activity_main">CBT Exam Studio</string>
+    <string name="package_name">com.sthitaprajna.cbtexam</string>
+    <string name="custom_url_scheme">com.sthitaprajna.cbtexam</string>
+</resources>
