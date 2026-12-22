@@ -61,3 +61,9 @@ All PDF extraction, question parsing, exam state, and report generation happen l
 ## Author
 
 **Created by M Sthitaprajna**
+<img width="591" height="1280" alt="photo_1_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/e34b02d8-41e6-40b9-8ec2-02b05573ae25" />
+<img width="591" height="1280" alt="photo_6_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/ff3ad77d-71fc-4768-ab36-f42f6e199d4e" />
+<img width="591" height="1280" alt="photo_5_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/21449252-d08d-44a2-81b5-a9dcaf9c56ca" />
+<img width="591" height="1280" alt="photo_4_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/b5ead61e-d1ce-4a24-bbfa-301bbff67ad0" />
+<img width="591" height="1280" alt="photo_3_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/2f5ee95b-e475-4efb-9cc4-f512d5ca9e2d" />
+<img width="591" height="1280" alt="photo_2_2026-12-23_03-29-39" src="https://github.com/user-attachments/assets/aef2f57c-1f58-4481-90e9-f45a458add12" />
